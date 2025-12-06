@@ -1,0 +1,198 @@
+{
+  "banks": [
+    {
+      "name": "HDFC Bank",
+      "senderIds": ["HDFCBK", "HDFC"],
+      "patterns": [
+        {
+          "regex": "Rs\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(debited|spent).*?(?:at|on)\\s+(.+?)(?:on|\\.|$|Avbl)",
+          "amountGroup": 1,
+          "merchantGroup": 3,
+          "type": "DEBIT"
+        },
+        {
+          "regex": "Rs\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*credited.*?(?:from|by)\\s+(.+?)(?:on|\\.|$)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "CREDIT"
+        }
+      ]
+    },
+    {
+      "name": "SBI",
+      "senderIds": ["SBMSMS", "SBIUPI", "SBIPSG"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:debited|withdrawn).*?(?:at|to)\\s+(.+?)(?:on|\\.|$)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "DEBIT"
+        },
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*credited.*?(?:from|by)\\s+(.+?)(?:on|\\.|$)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "CREDIT"
+        }
+      ]
+    },
+    {
+      "name": "ICICI Bank",
+      "senderIds": ["ICICIB", "ICICI"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:debited|spent).*?(?:at|on|towards)\\s+(.+?)(?:on|\\.|$)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "DEBIT"
+        },
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*credited.*?(?:from|by)\\s+(.+?)(?:on|\\.|$)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "CREDIT"
+        }
+      ]
+    },
+    {
+      "name": "Axis Bank",
+      "senderIds": ["AXISBK", "AXIS"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:debited|spent).*?(?:at|on)\\s+(.+?)(?:on|\\.|$)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "DEBIT"
+        },
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*credited.*?(?:from|by)\\s+(.+?)(?:on|\\.|$)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "CREDIT"
+        }
+      ]
+    },
+    {
+      "name": "Kotak Mahindra Bank",
+      "senderIds": ["KOTAKB", "KOTAK"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:debited|spent).*?(?:at|on)\\s+(.+?)(?:on|\\.|$)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "DEBIT"
+        }
+      ]
+    }
+  ],
+  "payment_apps": [
+    {
+      "name": "Google Pay",
+      "senderIds": ["GPAY", "GOOGLEPAY"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:sent to|paid to)\\s+(.+?)\\s*(?:via|using|on)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "DEBIT"
+        },
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:received from)\\s+(.+?)\\s*(?:via|using|on)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "CREDIT"
+        }
+      ]
+    },
+    {
+      "name": "PhonePe",
+      "senderIds": ["PHONEPE", "PNPE"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:sent to|paid to)\\s+(.+?)\\s*(?:via|on)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "DEBIT"
+        },
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:received from)\\s+(.+?)\\s*(?:via|on)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "CREDIT"
+        }
+      ]
+    },
+    {
+      "name": "Paytm",
+      "senderIds": ["PAYTM", "PYTM"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:paid to|sent to)\\s+(.+?)\\s*(?:via|on|\\.|$)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "DEBIT"
+        },
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:received from)\\s+(.+?)\\s*(?:via|on|\\.|$)",
+          "amountGroup": 1,
+          "merchantGroup": 2,
+          "type": "CREDIT"
+        }
+      ]
+    }
+  ],
+  "ecommerce": [
+    {
+      "name": "Amazon",
+      "senderIds": ["AMAZON", "AMZN"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:for|paid).*?(?:order|Order)",
+          "amountGroup": 1,
+          "merchantGroup": 0,
+          "merchantName": "Amazon",
+          "type": "DEBIT"
+        }
+      ]
+    },
+    {
+      "name": "Flipkart",
+      "senderIds": ["FLIPKART", "FLPKRT"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:for|paid).*?(?:order|Order)",
+          "amountGroup": 1,
+          "merchantGroup": 0,
+          "merchantName": "Flipkart",
+          "type": "DEBIT"
+        }
+      ]
+    },
+    {
+      "name": "Swiggy",
+      "senderIds": ["SWIGGY", "SWGGY"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:for|paid).*?(?:order|Order)",
+          "amountGroup": 1,
+          "merchantGroup": 0,
+          "merchantName": "Swiggy",
+          "type": "DEBIT"
+        }
+      ]
+    },
+    {
+      "name": "Zomato",
+      "senderIds": ["ZOMATO", "ZMATO"],
+      "patterns": [
+        {
+          "regex": "(?:Rs|INR)\\.?\\s*([0-9,]+\\.?[0-9]*)\\s*(?:for|paid).*?(?:order|Order)",
+          "amountGroup": 1,
+          "merchantGroup": 0,
+          "merchantName": "Zomato",
+          "type": "DEBIT"
+        }
+      ]
+    }
+  ]
+}

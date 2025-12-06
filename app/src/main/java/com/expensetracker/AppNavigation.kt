@@ -19,6 +19,9 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.compose.ui.graphics.vector.ImageVector
+import com.expensetracker.ui.dashboard.DashboardScreen
+import com.expensetracker.ui.transactions.TransactionListScreen
+import com.expensetracker.ui.settings.SettingsScreen
 
 /**
  * Main navigation component for the app.
@@ -63,16 +66,16 @@ fun AppNavigation() {
             modifier = Modifier.padding(innerPadding)
         ) {
             composable(Screen.Dashboard.route) {
-                PlaceholderScreen("Dashboard")
+                DashboardScreen()
             }
             composable(Screen.Transactions.route) {
-                PlaceholderScreen("Transactions")
+                TransactionListScreen()
             }
             composable(Screen.Reports.route) {
                 PlaceholderScreen("Reports")
             }
             composable(Screen.Settings.route) {
-                PlaceholderScreen("Settings")
+                SettingsScreen()
             }
         }
     }
