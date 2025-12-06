@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expense Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="monthly_spending">Monthly Spending</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    <string name="recent_transactions">Recent Transactions</string>
+
+    <!-- Transactions -->
+    <string name="transactions_title">Transactions</string>
+    <string name="add_transaction">Add Transaction</string>
+    <string name="search_transactions">Search transactions</string>
+    <string name="filter_by_category">Filter by category</string>
+    <string name="no_transactions">No transactions found</string>
+
+    <!-- Transaction Detail -->
+    <string name="transaction_details">Transaction Details</string>
+    <string name="amount">Amount</string>
+    <string name="merchant">Merchant</string>
+    <string name="category">Category</string>
+    <string name="date">Date</string>
+    <string name="description">Description</string>
+    <string name="edit_transaction">Edit Transaction</string>
+    <string name="delete_transaction">Delete Transaction</string>
+
+    <!-- Reports -->
+    <string name="reports_title">Reports</string>
+    <string name="export_excel">Export to Excel</string>
+    <string name="export_csv">Export to CSV</string>
+    <string name="monthly_report">Monthly Report</string>
+    <string name="custom_date_range">Custom Date Range</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="manage_categories">Manage Categories</string>
+    <string name="sms_permissions">SMS Permissions</string>
+    <string name="export_config">Export Configuration</string>
+    <string name="import_config">Import Configuration</string>
+    <string name="reset_learned_patterns">Reset Learned Patterns</string>
+
+    <!-- Permissions -->
+    <string name="permission_required">Permission Required</string>
+    <string name="sms_permission_rationale">This app needs SMS permissions to automatically detect transactions from bank and payment app messages. All data is processed locally and never shared.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="permission_denied">Permission Denied</string>
+    <string name="permission_denied_message">You can still use the app by manually adding transactions.</string>
+
+    <!-- Categories -->
+    <string name="category_food">Food &amp; Dining</string>
+    <string name="category_travel">Travel</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_bills">Bills &amp; Utilities</string>
+    <string name="category_house">House Expense</string>
+    <string name="category_investments">Investments</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_healthcare">Healthcare</string>
+    <string name="category_education">Education</string>
+    <string name="category_others">Others</string>
+
+    <!-- Actions -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="done">Done</string>
+    <string name="ok">OK</string>
+
+    <!-- Error Messages -->
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_invalid_amount">Please enter a valid amount</string>
+    <string name="error_no_merchant">Merchant name is required</string>
+    <string name="error_export_failed">Export failed</string>
+    <string name="export_success">Export successful</string>
+</resources>
